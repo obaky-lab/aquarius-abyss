@@ -1,5 +1,5 @@
 <!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>アクアライアス 深淵 ｜ AquaRIUS -ABYSS-</title>
+<link rel="preload" as="image" href="cover51.webp" fetchpriority="high"><title>アクアライアス 深淵 ｜ AquaRIUS -ABYSS-</title>
 <style>
 *{box-sizing:border-box;user-select:none;touch-action:none}
 body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 80% 40%,#12162cc2,#020917ea 80%),url(room.png) center/cover fixed;color:#e5ebf4;font: bold 14px system-ui}
@@ -145,7 +145,7 @@ nav button:disabled,#ocean button:disabled{opacity:.58;cursor:default;pointer-ev
  <path fill="url(#bakelite)" stroke="#0c0806" stroke-width=".9" d="M138 12l5-12h22l-5 12Z"/>
  <path stroke="#b49a7c" stroke-width=".65" d="M139 12h20"/><ellipse cx="151" cy="6.6" rx="8" ry="4.1" fill="url(#steel)" stroke="#746555" stroke-width=".6"/>
  <rect x="-1" y="22" width="162" height="8" rx="1" fill="#241e17"/><text x="11" y="28" font-size="6.5" fill="#e1d4b0" text-anchor="middle">⏏</text><text x="34" y="28" font-size="6.5" fill="#e1d4b0" text-anchor="middle">■</text><text x="57" y="28" font-size="6.5" fill="#e1d4b0" text-anchor="middle">◀◀</text><text x="80" y="28" font-size="6.5" fill="#e1d4b0" text-anchor="middle">▶▶</text><text x="103" y="28" font-size="6.5" fill="#e1d4b0" text-anchor="middle">◀</text><text x="126" y="28" font-size="6.5" fill="#e1d4b0" text-anchor="middle">●</text><text x="149" y="28" font-size="6.5" fill="#e1d4b0" text-anchor="middle">Ⅱ</text>
-</g></defs><g transform="matrix(.76 .077 0 .96 1349 482)"><use href="#keys" clip-path="url(#keyfront)"/><use href="#keys" transform="translate(0 12) skewX(-39) translate(0 -12)" clip-path="url(#keytop)"/></g></svg><div id="cover"><canvas id="carton" width="1659" height="948" aria-label="アクアライアス深淵"></canvas><button id="begin">あそぶ</button></div><main>
+</g></defs><g transform="matrix(.76 .077 0 .96 1349 482)"><use href="#keys" clip-path="url(#keyfront)"/><use href="#keys" transform="translate(0 12) skewX(-39) translate(0 -12)" clip-path="url(#keytop)"/></g></svg><div id="cover"><img id="carton" width="1659" height="948" src="cover51.webp" fetchpriority="high" alt="アクアライアス深淵"><button id="begin">あそぶ</button></div><main>
 <div id="stage"><div id="case"><canvas width="1746" height="901"></canvas>
 <button class="pump" id="left" aria-label="ポンプ A または Space">A</button></div>
 <section id="hold" hidden>一時停止<button id="resume">再開</button></section><section id="loss" hidden aria-label="ゲームオーバー">
@@ -155,7 +155,7 @@ nav button:disabled,#ocean button:disabled{opacity:.58;cursor:default;pointer-ev
 </section></div><nav><select id="bossPick" aria-label="対戦相手"></select><button id="rebox" title="箱に戻す" aria-label="箱に戻す"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z M3 7v10l9 4 9-4V7 M12 11v10 M7.5 5l9 4"/></svg></button><button id="pause" title="一時停止" aria-label="一時停止" aria-pressed="false" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5V19 M16 5V19"/></svg></button><button id="sound" title="音を出す" aria-label="音を出す"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z M16 9l6 6m0-6-6 6"/></svg></button><button id="pool" title="鑑賞モード" aria-label="鑑賞モード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12Q10 2 17 10L22 6V18L17 14Q10 22 3 12Z"/><circle cx="8" cy="11" r="1"/></svg></button><button id="test" title="物理検証" aria-label="物理検証"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8 M10 3v7L3 20q0 1 2 1h14q2 0 2-1l-7-10V3 M7 15h10"/></svg></button></nav>
 <div id="lab" hidden><button id="thrust" title="推力を切る" aria-label="推力を切る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h12a2 2 0 1 0-2-2 M2 12h17a2 2 0 1 0-2-2 M4 17h10a2 2 0 1 1-2 2"/></svg></button><button id="fin" title="胸ヒレ破壊" aria-label="胸ヒレ破壊"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18Q11 4 21 4Q16 10 19 19Z M7 17l9-9 M9 17l6-4"/></svg></button><button id="plate" title="装甲解除" aria-label="装甲解除"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 5v7q1 6 8 10 7-4 8-10V5z M14 3l-5 8h6l-5 9"/></svg></button><button id="flip" title="反転" aria-label="反転"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 0 1 17-2 M21 3v6h-6 M21 14a9 9 0 0 1-17 2M3 21v-6h6"/></svg></button><output></output></div>
 <div id="hint"></div></main>
-<canvas id="opening"></canvas><script src="release.js?v=050"></script></html>
+<canvas id="opening"></canvas><script>window.askPlay=()=>{window.playPending=true;document.getElementById("begin").textContent="準備中…"};document.getElementById("begin").onclick=document.getElementById("carton").onclick=window.askPlay</script><script src="release.js?v=051"></script></html>
 
 
 
